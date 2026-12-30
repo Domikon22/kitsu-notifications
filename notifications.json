@@ -1,0 +1,21 @@
+{
+  "notifications": [
+    {
+      "id": "kitsu-002",
+      "type": "NEWS",
+      "title": "Welcome to Kitsu!",
+      "message": "Thanks for using Kitsu Client.",
+      "date": "2026-12-30",
+      "enabled": true
+    },
+    {
+      "id": "kitsu-001",
+      "type": "UPDATE",
+      "title": "Kitsu Client Update",
+      "message": "Version 1.2.0 is now available!",
+      "date": "2026-12-30",
+      "version": "1.2.0",
+      "enabled": false
+    }
+  ]
+}
