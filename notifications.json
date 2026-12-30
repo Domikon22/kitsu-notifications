@@ -1,6 +1,14 @@
 {
   "notifications": [
     {
+      "id": "kitsu-003",
+      "type": "NEWS",
+      "title": "Early Aplha",
+      "message": "Kitsu Client is now officially in its Alpha phase!",
+      "date": "2026-12-30",
+      "enabled": true
+    },
+    {
       "id": "kitsu-002",
       "type": "NEWS",
       "title": "Welcome to Kitsu!",
